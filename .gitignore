@@ -11,3 +11,6 @@ findings.csv
 
 # macOS
 .DS_Store
+
+# kiro directory
+.kiro
